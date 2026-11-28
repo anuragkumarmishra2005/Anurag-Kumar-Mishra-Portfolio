@@ -8,10 +8,11 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-050505?style=for-the-badge&logo=typescript&logoColor=E8744A)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-050505?style=for-the-badge&logo=tailwindcss&logoColor=F4F1EA)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animated-050505?style=for-the-badge&logo=framer&logoColor=E8744A)](https://www.framer.com/motion/)
+[![Vercel](https://img.shields.io/badge/Live_on-Vercel-E8744A?style=for-the-badge&logo=vercel&logoColor=050505)](https://zippy-ruby-ygvn9m0.tmp.now)
 
 A modern, dark-first editorial portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and **Framer Motion** — pairing `#050505` near-black surfaces and `#F4F1EA` off-white typography (`Instrument Serif` + `Inter` + `JetBrains Mono`) with a warm `#E8744A` accent.
 
-[Report Bug](https://github.com/anuragkumarmishra2005/Anurag-Kumar-Mishra-Portfolio/issues) · [Connect on LinkedIn](https://linkedin.com/in/anurag-mishra-7b0b01276) · [Email Me](mailto:anuragkumarmishra414@gmail.com)
+**[View Live Portfolio](https://zippy-ruby-ygvn9m0.tmp.now)** · [Report Bug](https://github.com/anuragkumarmishra2005/Anurag-Kumar-Mishra-Portfolio/issues) · [Connect on LinkedIn](https://linkedin.com/in/anurag-mishra-7b0b01276) · [Email Me](mailto:anuragkumarmishra414@gmail.com)
 
 </div>
 
