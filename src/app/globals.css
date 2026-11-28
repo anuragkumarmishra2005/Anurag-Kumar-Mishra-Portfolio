@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050505;
+  --foreground: #f4f1ea;
+  --muted: #8a8a8a;
+  --accent: #e8744a;
+  --accent-soft: rgba(232, 116, 74, 0.14);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --surface: #0a0a0c;
+  --surface-elevated: #141414;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+  background-color: #050505;
+  color: #f4f1ea;
+}
+
+html[data-motion="off"] {
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #050505;
+  color: #f4f1ea;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #e8744a;
+  color: #050505;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 116, 74, 0.6);
+}
+
+/* Editorial serif italic styling */
+.editorial-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.font-mono-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #8a8a8a;
+}
+
+/* Marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+html[data-motion="off"] .animate-marquee {
+  animation: none;
+}
+
+/* Hide default cursor on desktop when custom cursor is active */
+@media (pointer: fine) {
+  html[data-motion="on"] body.custom-cursor-active,
+  html[data-motion="on"] body.custom-cursor-active a,
+  html[data-motion="on"] body.custom-cursor-active button {
+    cursor: none;
+  }
+}
